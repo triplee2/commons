@@ -1,0 +1,6 @@
+
+repos/
+inventories/*.sqlite
+*.backup.py
+__pycache__/
+.env
